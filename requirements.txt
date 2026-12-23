@@ -1,0 +1,13 @@
+ultralytics==8.4.250
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+shapely
+PyYAML
+tqdm
+Pillow
